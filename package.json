@@ -1,0 +1,28 @@
+{
+	"name": "@mailflare/plugin-email-server",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./mail": "./src/mail.ts"
+	},
+	"mailflare": {
+		"id": "email-server",
+		"name": "Email server",
+		"description": "Send mail straight from your own server, no outside mail service. Docker only; needs outgoing port 25.",
+		"kind": "provider",
+		"requires": {},
+		"mailflare": ">=0.7.0",
+		"capabilities": [],
+		"uses": {
+			"app-email": "^1.0.0"
+		},
+		"sends": true,
+		"repository": "coworkinc/plugin-email-server"
+	},
+	"dependencies": {
+		"@mailflare/plugin-sdk": "*"
+	},
+	"license": "MIT"
+}
